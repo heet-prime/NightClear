@@ -10,13 +10,15 @@ Predicts by 1 PM whether tonight (9–11 PM) will be clear enough for stargazing
 - Labels: ERA5 total cloud cover via the Open-Meteo Historical Weather API
 
 Note: tip_raw_2015_2025.csv (49 MB) is too large to include.
-Download it from the IEM ASOS site: station TIP (Rantoul), 2015-01-01 to 2025-12-31, all variables, then save it as tip_raw_2015_2025.csv in this folder.
+Download it from the IEM ASOS site: station TIP (Rantoul), 2015-01-01 to 2025-12-31, all variables, timezone America/Chicago, then save it as tip_raw_2015_2025.csv in this folder.
 
 ## How to run
 Run the notebooks in this order:
 1. data_clean.ipynb → builds features.csv
 2. label.ipynb → builds labels.csv
 3. NightClear_full_final.ipynb → baselines, models, results, and analysis
+
+All CSVs needed by NightClear_full_final.ipynb are included, so it can be run directly.
 
 ## Environment
 Python 3.13.5. Install packages with:
