@@ -1,0 +1,5 @@
+model,split,threshold,accuracy,precision,recall,f1,avg_precision
+logistic,train,0.38,0.549,0.425,0.868,0.57,0.531
+logistic,val,0.38,0.58,0.472,0.849,0.607,0.598
+random_forest,train,0.46,0.687,0.529,0.827,0.646,0.68
+random_forest,val,0.46,0.626,0.507,0.791,0.618,0.608

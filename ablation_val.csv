@@ -1,0 +1,5 @@
+features,n_features,logistic_AP,rf_AP
+all features,14,0.598,0.608
+no trend features,12,0.568,0.59
+no season,13,0.582,0.556
+sky only,3,0.455,0.439

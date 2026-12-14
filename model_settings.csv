@@ -1,0 +1,6 @@
+,0
+logistic_C,0.1
+logistic_threshold,0.38
+rf_max_depth,8.0
+rf_min_samples_leaf,20.0
+rf_threshold,0.46
